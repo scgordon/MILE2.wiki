@@ -6,9 +6,8 @@ The first step is to download Anaconda. Anaconda will create a python environmen
 
 Go to: https://www.continuum.io/downloads
 
-If you are using a Mac, I would suggest this package:
-https://repo.continuum.io/archive/Anaconda3-4.3.1-MacOSX-x86_64.pkg 
-
 Now download the MILE2 Repository zip, and unzip it. Location is not important so you can leave it in the Download. 
+
+Go to: https://github.com/scgordon/MILE2/archive/master.zip 
 
 Follow the Anaconda GUI installation instructions, start the application and click on Jupyter Notebooks.
