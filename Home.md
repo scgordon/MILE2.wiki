@@ -6,7 +6,7 @@ The first step is to download Anaconda. Anaconda will create a python environmen
 
 Go to: https://www.continuum.io/downloads
 
-Now download the MILE2 Repository zip, and unzip it. Location is not important so you can leave it in the Download. 
+Now download the MILE2 Repository zip, and unzip it. Location is not important so you can leave it in the Download directory. My personal preference is to have it in /Users/scgordon/MILE2 
 
 Go to: https://github.com/scgordon/MILE2/archive/master.zip 
 
