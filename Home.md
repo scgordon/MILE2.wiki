@@ -11,3 +11,5 @@ Now download the MILE2 Repository zip, and unzip it. Location is not important s
 Go to: https://github.com/scgordon/MILE2/archive/master.zip 
 
 Follow the Anaconda GUI installation instructions, start the application and click on Jupyter Notebooks.
+
+Your browser will open a file explorer, navigate to the directory the Notebook files you want to run are located in.
